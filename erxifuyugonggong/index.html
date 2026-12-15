@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儿媳妇公公_婆媳公公相处_家庭关系沟通</title>
+<meta name="description" content="儿媳妇公公关系相处指南：了解儿媳妇与公公沟通相处的方法与边界，化解家庭矛盾，共建和睦有爱的三代同堂生活。">
+<meta name="keywords" content="儿媳妇公公,婆媳公公相处,家庭关系,沟通相处,三代同堂">
+<meta name="author" content="和家小馆">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.hejiaxiaoguan.example/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#14503f;
+  --brand-light:#e6f2ee;
+  --accent:#d9822b;
+  --accent-soft:#fdf1e3;
+  --ink:#1c2b27;
+  --ink-soft:#4a5d57;
+  --line:#dbe6e2;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(20,80,63,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.03em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.3rem;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.95rem;transition:.25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:.45rem .85rem;border-radius:12px;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(140deg,#eef7f4 0%,#f7faf9 45%,#fdf5ec 100%);
+  padding:3.4rem 0 3rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(31,111,92,.13),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;color:var(--brand);
+  background:var(--brand-light);padding:.28rem .8rem;border-radius:999px;font-weight:600;
+}
+h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.3;margin:.9rem 0 1rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-soft);font-size:1.05rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.25)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-light);text-decoration:none}
+.hero-media{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;
+  background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.4rem 0 .7rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.tag-line{font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd9d1}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--brand-light);color:var(--brand);margin-bottom:.9rem;
+}
+
+/* 故事/人物 */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.story{
+  display:flex;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;transition:.28s;
+}
+.story:hover{box-shadow:var(--shadow);border-color:#bfd9d1}
+.story img{width:96px;height:96px;border-radius:50%;object-fit:cover;flex:0 0 96px;border:3px solid var(--brand-light)}
+.story h3{margin:.1rem 0 .35rem;font-size:1.05rem}
+.story .role{font-size:.82rem;color:var(--accent);font-weight:600}
+.story p{margin:.5rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* 工具条 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:.9rem 1.1rem;margin-bottom:1.4rem;
+}
+.toolbar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:var(--bg);color:var(--ink);
+}
+.toolbar input[type=search]:focus{border-color:var(--brand);background:#fff}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:14px}
+
+/* 文章卡 */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.art{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.art:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.art img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.art-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.art-body h3{margin:.2rem 0 .5rem;font-size:1.05rem;line-height:1.5}
+.art-body p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem}
+.art-meta{display:flex;gap:.6rem;font-size:.78rem;color:var(--accent);font-weight:600}
+.art-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.83rem;padding:.34rem .75rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#ffe9e5;border-color:#f4b5a8;color:#c3452c}
+.mini-btn.saved{background:var(--brand-light);border-color:#a9cfc3;color:var(--brand-dark)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .mark{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px}
+.faq-a p{padding:0 0 1.05rem;margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* 数据条 */
+.banner{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:2.2rem 2rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.banner b{display:block;font-size:1.7rem;line-height:1.3}
+.banner span{font-size:.86rem;opacity:.85}
+
+/* 评论 */
+.comments{display:grid;gap:1rem}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;display:flex;gap:.9rem}
+.cmt img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 46px}
+.cmt-name{font-weight:700;font-size:.94rem}
+.cmt-time{font-size:.78rem;color:#8a9a94}
+.cmt-text{margin:.35rem 0 0;font-size:.94rem;color:var(--ink-soft)}
+
+/* 表单/联系 */
+.join{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:2rem;
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+}
+.join input{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;margin:.4rem 0;
+}
+.join label{font-size:.87rem;color:var(--ink-soft);font-weight:600}
+.form-note{font-size:.8rem;color:#8a9a94;margin:.4rem 0 0}
+
+/* footer */
+footer{
+  background:#123b30;color:#cfe3dc;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.foot-grid a{color:#cfe3dc;font-size:.9rem;display:block;line-height:2}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 悬浮按钮 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123b30;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{max-width:620px}
+  .grid-3,.articles{grid-template-columns:repeat(2,1fr)}
+  .banner{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main-nav{
+    display:none;width:100%;margin:0;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.7rem .8rem;border-radius:10px}
+  .nav-bar{position:relative;flex-wrap:wrap}
+  .hero{padding:2.2rem 0 2rem}
+  .grid-3,.articles,.grid-2,.story-grid,.join{grid-template-columns:1fr}
+  .banner{grid-template-columns:1fr 1fr;padding:1.6rem 1.2rem}
+  .story img{width:72px;height:72px;flex:0 0 72px}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"和家小馆",
+  "alternateName":"儿媳妇公公相处指南",
+  "url":"https://www.hejiaxiaoguan.example/",
+  "description":"儿媳妇公公关系相处指南，提供儿媳妇与公公沟通相处、边界把握与家庭矛盾化解的实用方法。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"和家小馆",
+    "foundingDate":"2019"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="和家小馆 首页"><span class="dot" aria-hidden="true"></span>和家小馆</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">相处指南</a></li>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#articles">精选文章</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#comments">读者留言</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">儿媳妇公公 · 相处与沟通</span>
+        <h1 id="heroTitle">儿媳妇与<em>公公</em>之间，怎样相处才舒服</h1>
+        <p class="lead">儿媳妇公公这对关系，往往不吵不闹却容易生隔阂。我们把日常相处、说话方式、边界分寸和矛盾化解，拆成可以随手照做的小方法，让三代同堂的家庭少一点别扭，多一点默契。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看相处指南</a>
+          <a class="btn btn-ghost" href="#articles">阅读精选文章</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 类</b><span>高频相处场景</span></div>
+          <div><b>4 步</b><span>沟通修复方法</span></div>
+          <div><b>2019 起</b><span>持续整理家庭经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=70" alt="儿媳妇与公公在客厅一起喝茶聊天的家庭场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">GUIDE</span>
+        <h2 id="guideTitle">儿媳妇公公相处的六个关键场景</h2>
+        <p>相处好不好，常常取决于细节。下面六个场景几乎每个家庭都会遇到，提前想清楚，临场就不慌。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🍵</div>
+          <h3>初次见面的分寸</h3>
+          <p>第一次上门，儿媳妇不必急着表现得太能干，也不必刻意沉默。带上合乎口味的伴手礼，记住公公的称呼与口味，聊几句他熟悉的话题，比全程抢着干活更容易让儿媳妇公公彼此放松。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏠</div>
+          <h3>同住屋檐下的界线</h3>
+          <p>同住时最容易出问题的不是大事，而是客厅的电视、厨房的锅、阳台的花。儿媳妇与公公不妨事先约定几件小事：公共空间谁做主，私人时间不打扰，各自卧室不推门。界线清晰，感情反而不容易磨损。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🍲</div>
+          <h3>餐桌上的口味之争</h3>
+          <p>公公爱咸口、儿媳妇习惯清淡，是最常见的分歧。与其争出对错，不如把一顿饭分成两半照顾两边；儿媳妇主动问问公公想吃什么，公公也会体谅年轻人的口味。餐桌和气，家里就顺。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">👶</div>
+          <h3>隔代育儿的分工</h3>
+          <p>公公帮忙带孩子，是恩情也是容易起摩擦的地方。儿媳妇可以把底线事项讲清楚，比如睡觉时间、安全规则，其他小事尽量放手。公公被信任，才愿意听劝；儿媳妇少挑剔，才换来真心帮忙。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>话不投缘时怎么办</h3>
+          <p>儿媳妇公公之间常是话少，却不一定是冷。找不到话题时，可以用具体的事代替寒暄：问问老家的天气、菜价、老友近况。说不上就不说，倒一杯茶、递一把椅子，也是被看见的方式。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛠️</div>
+          <h3>矛盾之后的修复</h3>
+          <p>吵过之后别急着讲道理。儿媳妇可以先做一件小事降温，比如把公公的水杯洗干净放回原位；公公若能说一句"我昨天话重了"，隔阂就散了一半。修复靠动作，不靠长篇解释。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storyTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">STORIES</span>
+        <h2 id="storyTitle">他们如何把儿媳妇公公处成默契</h2>
+        <p>以下是和家小馆整理的三位读者的讲述。故事落定，细节仍有参考价值：关系是被日常一遍遍养出来的。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="儿媳妇林晓在阳台给公公浇花的近景" width="200" height="200" loading="lazy">
+          <div>
+            <h3>林晓</h3>
+            <span class="role">32 岁 · 婚后与公公同住</span>
+            <p>刚搬进公公家时，我最怕他管我买东西。后来我改了做法：大件先问一句，小事自己定。公公发现我不乱花，也就不再多问。现在我们共用一本记账本，他记水电，我记菜钱，反倒成了聊天由头。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="公公周伯伯在厨房准备家常菜的近景" width="200" height="200" loading="lazy">
+          <div>
+            <h3>周伯伯</h3>
+            <span class="role">68 岁 · 家中长辈</span>
+            <p>儿子出差多，家里就我和儿媳妇。我一开始总想管她的作息，后来想通了，年轻人有年轻人的过法。我现在只负责买菜做饭，不评价她的工作。儿媳妇下班会给我带热豆浆，这就够了。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" alt="儿媳妇苏敏在客厅陪公公看老照片的近景" width="200" height="200" loading="lazy">
+          <div>
+            <h3>苏敏</h3>
+            <span class="role">29 岁 · 两地生活</span>
+            <p>不常住一起，我反而更珍惜每次探望。我会提前问公公要我带什么，也请他给我留一口老家的腌菜。距离让儿媳妇公公少了日常摩擦，多了彼此惦记。每年一次中秋同住三天，成了我们家的固定约定。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="家庭相处数据">
+    <div class="wrap">
+      <div class="banner">
+        <div><b>6 类</b><span>常见相处场景</span></div>
+        <div><b>29 条</b><span>实用沟通句式</span></div>
+        <div><b>3 天</b><span>矛盾降温窗口</span></div>
+        <div><b>1 本</b><span>家庭约定清单</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="artTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">READING</span>
+        <h2 id="artTitle">儿媳妇公公精选文章</h2>
+        <p>按主题筛选，看看你家更接近哪一种情形。文章会不断更新。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchBox" placeholder="搜索标题或关键词，如：餐桌、育儿、边界" aria-label="搜索文章">
+        <div class="chips" role="group" aria-label="按主题筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="沟通" aria-pressed="false">沟通</button>
+          <button class="chip" data-tag="边界" aria-pressed="false">边界</button>
+          <button class="chip" data-tag="育儿" aria-pressed="false">育儿</button>
+          <button class="chip" data-tag="同住" aria-pressed="false">同住</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共显示 6 篇文章</p>
+
+      <div class="articles" id="articleList">
+        <article class="art" data-tag="沟通" data-title="儿媳妇公公第一次深聊 从一句老家近况开始">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="儿媳妇与公公坐在餐桌旁认真交谈" width="700" height="438" loading="lazy">
+          <div class="art-body">
+            <div class="art-meta"><span>沟通</span><span>阅读约 4 分钟</span></div>
+            <h3>儿媳妇公公第一次深聊：从一句老家近况开始</h3>
+            <p>很多儿媳妇和公公聊不下去，是因为一开口就谈家务和育儿。换一个入口，问他老家今年收成、老邻居身体如何，话自然就多了。文章给出五个可复制的问题模板。</p>
+            <div class="art-foot">
+              <button class="mini-btn like" data-count="128">👍 赞 <span>128</span></button>
+              <button class="mini-btn save">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art" data-tag="边界" data-title="同住家庭公约 儿媳妇公公各退一步的三条线">
+          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=700&q=70" alt="三代同堂家庭客厅中的沙发与绿植场景" width="700" height="438" loading="lazy">
+          <div class="art-body">
+            <div class="art-meta"><span>边界</span><span>阅读约 5 分钟</span></div>
+            <h3>同住家庭公约：儿媳妇公公各退一步的三条线</h3>
+            <p>空间线、时间线、决定线。把三条线写在纸上贴到冰箱，比反复口头提醒有效得多。文章附一份可直接抄写的家用公约模板，涵盖作息、用餐、访客与带娃安排。</p>
+            <div class="art-foot">
+              <button class="mini-btn like" data-count="96">👍 赞 <span>96</span></button>
+              <button class="mini-btn save">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art" data-tag="沟通" data-title="儿媳妇公公吵架后 72 小时修复法">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="家人在客厅围坐一起缓和气氛的场景" width="700" height="438" loading="lazy">
+          <div class="art-body">
+            <div class="art-meta"><span>沟通</span><span>阅读约 4 分钟</span></div>
+            <h3>儿媳妇公公吵架后 72 小时修复法</h3>
+            <p>当场讲道理往往两败俱伤。把这 72 小时分成冷静、递话、小动作、复盘四步，儿媳妇先递杯子，公公再补一句软话，隔阂能在三天内大幅软化。</p>
+            <div class="art-foot">
+              <button class="mini-btn like" data-count="73">👍 赞 <span>73</span></button>
+              <button class="mini-btn save">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art" data-tag="育儿" data-title="公公带娃 儿媳妇如何说清底线又不伤人">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=700&q=70" alt="公公牵着孩子在小区花园散步" width="700" height="438" loading="lazy">
+          <div class="art-body">
+            <div class="art-meta"><span>育儿</span><span>阅读约 5 分钟</span></div>
+            <h3>公公带娃，儿媳妇如何说清底线又不伤人</h3>
+            <p>安全与健康是硬底线，零食与穿衣可商量。儿媳妇用"我们共同的目标"来开头，把要求说成一起保护孩子，比指责更少对抗。附三句可以直接照说的表达。</p>
+            <div class="art-foot">
+              <button class="mini-btn like" data-count="141">👍 赞 <span>141</span></button>
+              <button class="mini-btn save">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art" data-tag="同住" data-title="三代同堂的厨房 谁说了算">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=700&q=70" alt="厨房灶台前长辈与年轻人一起备餐" width="700" height="438" loading="lazy">
+          <div class="art-body">
+            <div class="art-meta"><span>同住</span><span>阅读约 4 分钟</span></div>
+            <h3>三代同堂的厨房，谁说了算</h3>
+            <p>厨房是公公的阵地，也是儿媳妇的口味战场。文章提出"轮值制+留一份"的办法：一周分几天各自掌勺，另一个人不评价。小小的厨房秩序，能消掉大半家庭火气。</p>
+            <div class="art-foot">
+              <button class="mini-btn like" data-count="88">👍 赞 <span>88</span></button>
+              <button class="mini-btn save">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art" data-tag="边界" data-title="儿媳妇公公的称呼与礼物 边界感藏在细节里">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=70" alt="儿媳妇把礼物递给公公的家庭瞬间" width="700" height="438" loading="lazy">
+          <div class="art-body">
+            <div class="art-meta"><span>边界</span><span>阅读约 3 分钟</span></div>
+            <h3>儿媳妇公公的称呼与礼物：边界感藏在细节里</h3>
+            <p>称呼稳稳当当，礼物合情合礼，关系就不容易错位。给公公送茶具、护膝、一本老相册，比送贵重补品更合适。文章列出适合与不适合的礼物清单各六项。</p>
+            <div class="art-foot">
+              <button class="mini-btn like" data-count="65">👍 赞 <span>65</span></button>
+              <button class="mini-btn save">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyNote">没有找到相关文章，换一个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">儿媳妇公公常见问题</h2>
+        <p>点击问题展开查看。这些都是读者问得最多、也最实际的困惑。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">公公总是管我买东西，怎么办？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先分清他是担心钱还是习惯了做主。若是担心，主动报一报大件开销，让他看得见你并不乱花；若是习惯，就固定一句温和的回应："这个我先记下来，月底一起看。"不顶撞、也不放弃决定权，几次之后界线就稳了。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">儿媳妇和公公说话总冷场，是不是关系不好？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。年龄、的话题不同，冷场很正常。判断关系好不好，看的是愿不愿意互相递个步子：他会不会给你留一口菜，你会不会记得他的药。安静相处并不等于关系差，别自己先判了死刑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">公公带娃方式老派，能直接指出吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以指出，但要区分硬底线和软习惯。安全、用药、接送是底线，必须说清；追着喂饭、多穿一件这类小事，能放就放。表达时把话放在孩子身上："医生说这个不能吃，我们一起记住。"比"您这样不对"容易接受。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">公公身体不好，儿媳妇要不要贴身照顾？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>照顾是每家情况不同的题，关键是分工明确。儿媳妇可以把陪诊、买药、做饭、夜间照看分成几块，与丈夫和公公本人商量各自承担哪些。既不必勉强独自扛下，也无需完全回避，说清楚边界反而让全家安心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">公公开口挑剔我做的饭，怎么回？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先接住挑剔，再给一个可执行的出口："那这次先按我的做法，下次您教我您的版本。"把评价转成共同做饭，气就消了。若长期如此，可以在他心情好时提一句："您愿意教，我很想学，但别当着孩子的面说我。"</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丈夫总当传话筒，让矛盾更大怎么办？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当面沟通比层层转述更稳。儿媳妇可以找一个不赶时间的时间，直接和公公说两三件具体的事，不夹带情绪。丈夫的角色更适合做氛围的缓和者，而不是唯一的消息通道。一次直接对话，常常胜过十次转述。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments" aria-labelledby="cmtTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">COMMUNITY</span>
+        <h2 id="cmtTitle">读者留言</h2>
+        <p>来自正在经历儿媳妇公公相处的读者。你想说的话，也欢迎在下方留言。</p>
+      </div>
+      <div class="comments">
+        <article class="cmt">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="读者小满的头像" width="120" height="120" loading="lazy">
+          <div>
+            <div class="cmt-name">小满</div>
+            <div class="cmt-time">2026-11-28</div>
+            <p class="cmt-text">按文章里的"厨房轮值制"试了一周，公公做饭那天我不评价，他竟然主动问我要不要少放盐。原来不是他听不进去，是我说话的方式让他先堵住了耳朵。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="读者阿诚的头像" width="120" height="120" loading="lazy">
+          <div>
+            <div class="cmt-name">阿诚</div>
+            <div class="cmt-time">2026-11-21</div>
+            <p class="cmt-text">我是儿子，也是夹在中间的人。这篇文章最提醒我的一点是别当传话筒，让儿媳妇和公公直接聊。我照做了两周，家里气氛确实松下来不少。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="读者周阿姨的头像" width="120" height="120" loading="lazy">
+          <div>
+            <div class="cmt-name">周阿姨</div>
+            <div class="cmt-time">2026-11-15</div>
+            <p class="cmt-text">我家老头子就是话少，儿媳妇以前以为他不喜欢她。后来我提议让他给儿媳妇留一口她爱吃的腌菜，现在两个人偶尔能一起看球赛。有些关系，靠的是手里递出去的那一样东西。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <span class="tag-line">JOIN US</span>
+          <h2 id="joinTitle">把你的儿媳妇公公相处故事写下来</h2>
+          <p style="color:var(--ink-soft)">和家小馆持续收集真实家庭经验，让更多儿媳妇与公公找到舒服的相处方式。留下你的故事线索，或只留下邮箱订阅每周一更的相处笔记。</p>
+          <p class="form-note">我们只用于内容沟通与更新提醒，不会用于其他用途。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label for="joinName">称呼</label>
+          <input id="joinName" name="name" type="text" placeholder="怎么称呼你，例如：林晓" autocomplete="name">
+          <label for="joinEmail">邮箱</label>
+          <input id="joinEmail" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+          <label for="joinStory">一句话故事线索</label>
+          <input id="joinStory" name="story" type="text" placeholder="例如：同住后因为餐桌口味起过争执">
+          <button class="btn btn-primary" type="submit" style="margin-top:.9rem">提交线索</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>和家小馆</h3>
+        <p style="font-size:.9rem;line-height:1.9;margin:0">专注儿媳妇公公关系相处的内容小站。把家庭里的沟通方式讲得更具体，把边界讲得更清楚，愿每个三代同堂的家都能安静地过好日子。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <a href="#guide">相处指南</a>
+        <a href="#stories">真实故事</a>
+        <a href="#articles">精选文章</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>常见主题</h3>
+        <a href="#articles">沟通说话方式</a>
+        <a href="#articles">同住边界约定</a>
+        <a href="#articles">隔代育儿分工</a>
+        <a href="#comments">读者经验交流</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 和家小馆 · 儿媳妇公公相处指南</span>
+      <span>内容示例 · 更新于 2026年12月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchBox = document.getElementById('searchBox');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var arts = Array.prototype.slice.call(document.querySelectorAll('#articleList .art'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchBox.value.trim().toLowerCase();
+    var shown = 0;
+    arts.forEach(function(a){
+      var tag = a.getAttribute('data-tag');
+      var title = (a.getAttribute('data-title') || '').toLowerCase();
+      var text = a.textContent.toLowerCase();
+      var tagOk = activeTag === '全部' || tag === activeTag;
+      var qOk = q === '' || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      a.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultNote.textContent = '共显示 ' + shown + ' 篇文章' + (activeTag !== '全部' ? '（主题：' + activeTag + '）' : '');
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      activeTag = c.getAttribute('data-tag');
+      chips.forEach(function(x){ x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchBox.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        toast('感谢你的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '🔖 已收藏' : '🔖 收藏';
+      toast(on ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿/订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('joinEmail').value.trim();
+    var story = document.getElementById('joinStory').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请填写正确的邮箱地址');
+      document.getElementById('joinEmail').focus();
+      return;
+    }
+    if(story.length < 4){
+      toast('再写几个字，方便我们了解你的故事线索');
+      document.getElementById('joinStory').focus();
+      return;
+    }
+    toast('已收到你的线索，我们会认真阅读并回复');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
