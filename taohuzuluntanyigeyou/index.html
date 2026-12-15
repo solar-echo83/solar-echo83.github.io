@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>taohuzu论坛_桃花族社区交流平台_桃花族论坛官网</title>
+<meta name="description" content="taohuzu论坛是桃花族社区的中文交流平台，汇集生活分享、经验问答、兴趣小组与每日精选话题，为成员提供清晰、友善的讨论空间。">
+<meta name="keywords" content="taohuzu论坛,桃花族社区,桃花族论坛,中文社区,兴趣交流">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.taohuzu.example/">
+<meta property="og:title" content="taohuzu论坛_桃花族社区交流平台">
+<meta property="og:description" content="桃花族社区的中文交流平台，汇集生活分享、经验问答与兴趣小组。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e0607e;
+  --brand-2:#b8446a;
+  --brand-soft:#fde8ee;
+  --ink:#241c22;
+  --ink-2:#4a3d45;
+  --muted:#7d6e76;
+  --line:#ecdfe4;
+  --bg:#fdf8fa;
+  --card:#ffffff;
+  --ok:#2f7d63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(120,60,84,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.95rem + 0.2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,1.2rem + 1.8vw,2.7rem)}
+h2{font-size:clamp(1.3rem,1.05rem + 0.9vw,1.9rem)}
+h3{font-size:clamp(1.05rem,0.98rem + 0.35vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,3vw,28px)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:clamp(12px,2vw,28px);min-height:64px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+  color:var(--brand-2);display:flex;align-items:center;gap:8px;
+}
+.logo-dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:.95rem;color:var(--ink-2);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-2)}
+.site-nav{display:flex;gap:clamp(10px,1.6vw,22px);flex-wrap:wrap;margin-left:auto}
+.site-nav a{
+  padding:6px 2px;color:var(--ink-2);font-size:.96rem;position:relative;
+  transition:color .2s ease;
+}
+.site-nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--brand);
+  transition:right .25s ease;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-2)}
+.site-nav a:hover::after{right:0}
+.site-nav a.is-active::after{right:0}
+.header-actions{display:flex;gap:10px;align-items:center}
+.search-box{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px}
+.search-box input{border:0;outline:none;background:transparent;font-size:.92rem;width:clamp(96px,14vw,170px);color:var(--ink)}
+.search-box button{
+  border:0;border-radius:999px;padding:6px 14px;font-size:.86rem;cursor:pointer;
+  background:var(--brand);color:#fff;transition:background .2s ease,transform .15s ease;
+}
+.search-box button:hover{background:var(--brand-2)}
+.search-box button:active{transform:scale(.96)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 12% -8%,rgba(224,96,126,.22),transparent 62%),
+    radial-gradient(900px 420px at 96% 6%,rgba(184,68,106,.16),transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(38px,6vw,74px) 0 clamp(28px,4vw,46px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,3.4vw,48px);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-2);
+  font-size:.8rem;letter-spacing:.14em;padding:5px 12px;border-radius:999px;margin-bottom:14px;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,.92rem + .3vw,1.1rem)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 22px;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(184,68,106,.24)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(184,68,106,.3)}
+.btn-ghost{background:#fff;color:var(--brand-2);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(14px,2.4vw,32px);margin-top:26px;padding-top:20px;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:clamp(1.15rem,1rem + .6vw,1.5rem);color:var(--brand-2)}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(16px,2vw,24px);box-shadow:var(--shadow);
+}
+.hero-card .row{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line)}
+.hero-card .row:last-child{border-bottom:0}
+.hero-card .row img{width:64px;height:48px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.hero-card .row strong{display:block;font-size:.94rem}
+.hero-card .row small{color:var(--muted);font-size:.8rem}
+
+/* Sections */
+section{padding:clamp(34px,5vw,64px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(18px,2.6vw,32px)}
+.section-head p{color:var(--muted);margin:0}
+.section-alt{background:linear-gradient(180deg,#fff,#fbf3f6)}
+
+/* Tags filter */
+.tag-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:7px 15px;border-radius:999px;font-size:.87rem;transition:all .2s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-2)}
+.tag[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff;box-shadow:0 6px 16px rgba(184,68,106,.22)}
+
+/* Cards grid */
+.grid{display:grid;gap:clamp(14px,2vw,22px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .25s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f2cbdb}
+.card-media{position:relative;aspect-ratio:16/10;background:#f6eaee;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:16px 18px 14px;display:flex;flex-direction:column;flex:1}
+.badge{
+  display:inline-block;font-size:.74rem;letter-spacing:.06em;color:var(--brand-2);
+  background:var(--brand-soft);padding:3px 10px;border-radius:999px;margin-bottom:8px;align-self:flex-start;
+}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0 0 12px;flex:1}
+.card-meta{display:flex;align-items:center;gap:10px;font-size:.8rem;color:var(--muted);padding-top:10px;border-top:1px dashed var(--line)}
+.card-meta .spacer{margin-left:auto}
+
+/* Interaction buttons */
+.act{
+  display:inline-flex;align-items:center;gap:5px;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:4px 11px;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-2);background:#fff5f8}
+.act.liked{background:var(--brand-soft);border-color:#f3b3c6;color:var(--brand-2);font-weight:600}
+.act.saved{background:#effaf5;border-color:#bfe4d4;color:var(--ok);font-weight:600}
+
+/* Feature list */
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px);list-style:none;padding:0}
+.feature-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 20px 18px;transition:transform .2s ease,box-shadow .25s ease;
+}
+.feature-list li:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature-list .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:12px;
+  background:linear-gradient(135deg,var(--brand-soft),#fff);color:var(--brand-2);font-weight:800;font-size:1.05rem;
+}
+.feature-list h3{margin-bottom:6px}
+.feature-list p{color:var(--muted);font-size:.9rem;margin:0}
+
+/* Topics table-like list */
+.topic{display:flex;gap:16px;align-items:center;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);transition:all .2s ease}
+.topic:hover{border-color:#f2cbdb;box-shadow:var(--shadow)}
+.topic .idx{
+  flex:0 0 auto;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-2);font-weight:700;font-size:.9rem;
+}
+.topic .txt{flex:1;min-width:0}
+.topic .txt strong{display:block;font-size:.97rem}
+.topic .txt span{font-size:.82rem;color:var(--muted)}
+.topic .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.topic .tags i{font-style:normal;font-size:.74rem;color:var(--brand-2);background:#fdf1f5;border-radius:6px;padding:2px 8px}
+.topic-list{display:grid;gap:12px}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:16px 18px;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+  transition:color .2s ease;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .sign{color:var(--brand);font-size:1.1rem;transition:transform .25s ease}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 18px 16px;margin:0;color:var(--muted);font-size:.92rem}
+
+/* About / quote */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,44px);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.quote{
+  border-left:4px solid var(--brand);background:#fff;padding:16px 20px;border-radius:0 14px 14px 0;
+  color:var(--ink-2);font-size:.95rem;box-shadow:var(--shadow);
+}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.numbers div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.numbers b{display:block;color:var(--brand-2);font-size:1.25rem}
+.numbers span{font-size:.8rem;color:var(--muted)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(24px,3.4vw,44px);display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  box-shadow:0 18px 40px rgba(184,68,106,.26);
+}
+.cta-band h2{color:#fff;margin-bottom:8px}
+.cta-band p{color:rgba(255,255,255,.88);margin:0;max-width:56ch}
+.cta-band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-2)}
+.cta-band .btn-ghost:hover{background:#fff5f8}
+
+/* Footer */
+.site-footer{background:#241c22;color:#e8dbe0;padding:clamp(32px,4vw,54px) 0 24px;margin-top:clamp(30px,4vw,58px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(18px,3vw,36px)}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:12px}
+.site-footer a{color:#cbbac2;font-size:.9rem;display:block;padding:3px 0;transition:color .2s ease}
+.site-footer a:hover{color:#ffd9e4}
+.site-footer p{color:#b6a5ad;font-size:.88rem}
+.footer-bottom{
+  margin-top:26px;padding-top:16px;border-top:1px solid #3a2f36;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#9c8b93;font-size:.82rem;
+}
+
+/* Toast & modal & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#241c22;color:#fff;padding:11px 20px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(36,28,34,.55);display:none;place-items:center;z-index:100;padding:18px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:24px;
+  box-shadow:0 24px 60px rgba(0,0,0,.24);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:10px}
+.modal p{color:var(--muted);font-size:.92rem}
+.modal label{display:block;font-size:.86rem;margin:12px 0 5px;color:var(--ink-2)}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(224,96,126,.16)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+#backTop{
+  position:fixed;right:18px;bottom:22px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-2);font-size:1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-soft)}
+
+/* Empty state */
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-list{grid-template-columns:repeat(2,1fr)}
+  .numbers{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-card{order:2}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    width:100%;display:none;flex-direction:column;gap:2px;margin:0 0 12px;
+    border-top:1px solid var(--line);padding-top:10px;
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:10px 4px;border-bottom:1px dashed var(--line)}
+  .header-actions{width:100%;margin-bottom:10px}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .grid-3,.grid-2,.feature-list,.numbers,.about-grid{grid-template-columns:1fr}
+  .cta-band{text-align:left}
+  .topic{flex-wrap:wrap}
+  .topic .idx{width:30px;height:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="taohuzu论坛首页"><span class="logo-dot" aria-hidden="true"></span>taohuzu论坛</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#boards">兴趣版块</a>
+      <a href="#topics">热门话题</a>
+      <a href="#guide">社区指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入桃花族</a>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内话题搜索">
+        <input type="search" id="searchInput" placeholder="搜索话题关键词" aria-label="搜索话题关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">TAOHUZU · 桃花族社区</span>
+        <h1 id="hero-title">taohuzu论坛：一个有温度的桃花族社区交流平台</h1>
+        <p class="lead">taohuzu论坛是面向中文用户开放的桃花族社区交流平台。这里汇集生活分享、经验问答、兴趣小组与每日精选话题，我们坚持清晰的分区、友善的回复、可追溯的讨论记录，让每一次提问都能得到耐心的回答，让每一份经验都值得被留在这里。</p>
+        <p class="lead">无论你是刚接触桃花族论坛的新朋友，还是长期活跃的老成员，都可以在 taohuzu论坛 找到与自己兴趣相符的版块。版块按主题划分，话题按时间沉淀，你只需要带上好奇心，就能轻松加入讨论。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#boards">浏览兴趣版块</a>
+          <a class="btn btn-ghost" href="#topics">查看今日热门</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>18</b><span>主题版块</span></div>
+          <div class="stat"><b>42,600+</b><span>累计讨论帖</span></div>
+          <div class="stat"><b>96%</b><span>问题回复率</span></div>
+          <div class="stat"><b>7×12</b><span>在线值班巡查</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐话题">
+        <h2 style="font-size:1.02rem;margin-bottom:6px">今日推荐话题</h2>
+        <p style="font-size:.86rem;color:var(--muted);margin-bottom:10px">由社区编辑与版主共同挑选，观点温和、内容可读性高。</p>
+        <div class="row">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=200&q=60" alt="taohuzu论坛热门话题：桌面整理与效率习惯分享" loading="lazy" width="128" height="96">
+          <div><strong>桌面整理与日常效率的三个小习惯</strong><small>生活资讯版 · 今日新增 128 条回复</small></div>
+        </div>
+        <div class="row">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=200&q=60" alt="桃花族论坛成员线下读书小组交流场景" loading="lazy" width="128" height="96">
+          <div><strong>线下读书小组如何约定节奏与分工</strong><small>兴趣小组版 · 版主推荐</small></div>
+        </div>
+        <div class="row">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=200&q=60" alt="桃花族社区新人发帖规范与排版示例" loading="lazy" width="128" height="96">
+          <div><strong>新人发帖排版指南：让标题先讲清重点</strong><small>社区指南版 · 置顶</small></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="boards" class="section-alt" aria-labelledby="boards-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="boards-title">兴趣版块：按主题找到你的同好</h2>
+        <p>桃花族论坛的版块结构经过多轮整理，避免内容交叉与重复发帖。你可以先用下方标签快速筛选感兴趣的版块，再点开查看该版块的讨论氛围与常用标签。每个版块都设有版主与明确的发帖规范，保证讨论质量稳定。</p>
+      </div>
+
+      <div class="tag-bar" role="group" aria-label="版块标签筛选">
+        <button class="tag" data-filter="all" aria-pressed="true">全部版块</button>
+        <button class="tag" data-filter="life" aria-pressed="false">生活</button>
+        <button class="tag" data-filter="hobby" aria-pressed="false">兴趣</button>
+        <button class="tag" data-filter="skill" aria-pressed="false">技能</button>
+        <button class="tag" data-filter="help" aria-pressed="false">互助</button>
+      </div>
+
+      <div class="grid grid-3" id="boardGrid">
+        <article class="card" data-cat="life">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=640&q=60" alt="桃花族论坛生活资讯版块：居家布置与日常收纳分享" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="badge">生活资讯</span>
+            <h3>生活资讯</h3>
+            <p>分享居家布置、日常收纳、通勤经验与生活新发现。这里鼓励把过程写清楚，让后来的人能照着做，而不是只贴一张图。</p>
+            <div class="card-meta"><span>版主：青柚</span><span class="spacer"></span><span>帖子 9,860</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hobby">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=60" alt="桃花族论坛兴趣小组版块：户外徒步与城市漫游话题" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="badge">兴趣小组</span>
+            <h3>兴趣小组</h3>
+            <p>从阅读、摄影到城市漫步与手作，成员可以发起小型活动、约定的进度与分工，也可为线上话题提供线下延伸的建议。</p>
+            <div class="card-meta"><span>版主：苏木</span><span class="spacer"></span><span>帖子 7,420</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="skill">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=640&q=60" alt="桃花族社区技能提升版块：写作与表达训练讨论" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="badge">技能提升</span>
+            <h3>技能提升</h3>
+            <p>写作、表达、表格整理、图片处理与时间管理，成员互相点评练习成果。反馈讲究具体可改，避免空泛的表扬或否定。</p>
+            <div class="card-meta"><span>版主：白露</span><span class="spacer"></span><span>帖子 6,150</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="help">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=640&q=60" alt="taohuzu论坛互助问答版块：成员互相解答疑难问题" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="badge">互助问答</span>
+            <h3>互助问答</h3>
+            <p>遇到具体问题可以在这里提问，提问模板引导你写清背景、已尝试方法与期望结果，回答者也能更快给出有针对性的建议。</p>
+            <div class="card-meta"><span>版主：程野</span><span class="spacer"></span><span>帖子 8,930</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=640&q=60" alt="桃花族论坛饮食日常版块：家常菜谱与食材搭配经验" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="badge">饮食日常</span>
+            <h3>饮食日常</h3>
+            <p>家常菜谱、食材替换与备餐思路。帖子里会附上调味比例与耗时标注，方便照着执行，也欢迎分享失败经验与改进方式。</p>
+            <div class="card-meta"><span>版主：小满</span><span class="spacer"></span><span>帖子 5,410</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hobby">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=60" alt="桃花族社区旅行见闻版块：短途出行路线与见闻记录" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="badge">旅行见闻</span>
+            <h3>旅行见闻</h3>
+            <p>短途出行、周边散步路线与见闻记录。侧重真实时间成本与交通细节，帮读者判断是否值得走一趟。</p>
+            <div class="card-meta"><span>版主：南风</span><span class="spacer"></span><span>帖子 4,780</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="filterNote" style="font-size:.85rem;color:var(--muted);margin-top:14px">当前显示：全部版块。</p>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="topics-title">热门话题：正在被认真讨论的内容</h2>
+        <p>以下话题由浏览量与互动质量共同加权，分别来自桃花族论坛的不同版块。你可以点开正文阅读，也可以在讨论帖中留下自己的看法与补充经验。我们更看重讨论的完整度，而不是单纯的热度。</p>
+      </div>
+
+      <div class="topic-list" id="topicList">
+        <article class="topic" data-cat="life">
+          <div class="idx">01</div>
+          <div class="txt">
+            <strong>一周桌面整理复盘：哪些收纳方式真的能坚持下来</strong>
+            <span>生活资讯版 · 更新于 12月3日 · 128 条回复</span>
+            <div class="tags"><i>整理</i><i>习惯</i><i>效率</i></div>
+          </div>
+          <button class="act likeBtn" type="button" data-count="86" aria-pressed="false">♡ 赞 <b>86</b></button>
+          <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+
+        <article class="topic" data-cat="hobby">
+          <div class="idx">02</div>
+          <div class="txt">
+            <strong>读书小组的八人上限是怎么定下来的：节奏与分工经验谈</strong>
+            <span>兴趣小组版 · 更新于 12月2日 · 96 条回复</span>
+            <div class="tags"><i>阅读</i><i>小组</i><i>协作</i></div>
+          </div>
+          <button class="act likeBtn" type="button" data-count="64" aria-pressed="false">♡ 赞 <b>64</b></button>
+          <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+
+        <article class="topic" data-cat="skill">
+          <div class="idx">03</div>
+          <div class="txt">
+            <strong>写作练习营第三期反馈：把形容词换成具体细节之后</strong>
+            <span>技能提升版 · 更新于 12月1日 · 74 条回复</span>
+            <div class="tags"><i>写作</i><i>练习</i><i>点评</i></div>
+          </div>
+          <button class="act likeBtn" type="button" data-count="52" aria-pressed="false">♡ 赞 <b>52</b></button>
+          <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+
+        <article class="topic" data-cat="help">
+          <div class="idx">04</div>
+          <div class="txt">
+            <strong>发帖格式求助：如何让标题在搜索结果里更清楚</strong>
+            <span>互助问答版 · 更新于 12月1日 · 58 条回复</span>
+            <div class="tags"><i>发帖</i><i>排版</i><i>新人</i></div>
+          </div>
+          <button class="act likeBtn" type="button" data-count="41" aria-pressed="false">♡ 赞 <b>41</b></button>
+          <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+
+        <article class="topic" data-cat="life">
+          <div class="idx">05</div>
+          <div class="txt">
+            <strong>家常汤品的食材替换清单：手边有什么就先做什么</strong>
+            <span>饮食日常版 · 更新于 11月30日 · 83 条回复</span>
+            <div class="tags"><i>菜谱</i><i>替换</i><i>备餐</i></div>
+          </div>
+          <button class="act likeBtn" type="button" data-count="73" aria-pressed="false">♡ 赞 <b>73</b></button>
+          <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+      </div>
+      <div class="empty" id="topicEmpty" hidden>没有找到与搜索关键词匹配的话题，试试「整理」「阅读」「写作」或清空搜索框。</div>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="why-title">为什么成员愿意留在 taohuzu论坛</h2>
+        <p>社区的价值不在功能堆叠，而在于让交流变得省力、让人愿意回复。我们把常用的几条原则整理成下面四点，每个版块都按同样的标准执行。</p>
+      </div>
+      <ul class="feature-list">
+        <li>
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>分区清晰，找帖不绕路</h3>
+          <p>版块按生活、兴趣、技能、互助四大类组织，帖子必须带上对应标签。同主题内容集中讨论，减少重复提问，也让老帖更容易被后来的人搜到。</p>
+        </li>
+        <li>
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>回复有信息量</h3>
+          <p>鼓励写出自己的实际经历与判断依据，而不是只留一句结论。版主会整理优质回复放入精选，让好答案不必翻完全部评论才出现。</p>
+        </li>
+        <li>
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>氛围友善，边界明确</h3>
+          <p>提示与纠错并行：先尊重再讨论，不人身攻击、不刷屏、不搬运未核实信息。违规内容会被折叠，处理结果在版块公告中说明。</p>
+        </li>
+        <li>
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>新人也能上手</h3>
+          <p>发帖模板、排版示例与常见问题说明放在固定入口。新人前三次发帖会有志愿者跟进回复，帮助补齐缺失信息，避免沉帖。</p>
+        </li>
+        <li>
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>内容可沉淀</h3>
+          <p>帖子按主题归档并保留历史版本，讨论脉络完整。即使间隔几个月再回来看，也能顺着上下文理解结论是怎么形成的。</p>
+        </li>
+        <li>
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>互动克制，不打扰</h3>
+          <p>不设置强制签到与弹窗提醒，消息按需要订阅。收藏与关注只影响你自己的阅读列表，不会反复推送同类内容。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <span class="eyebrow">社区指南</span>
+          <h2 id="guide-title">在桃花族论坛发好一篇帖子的三个步骤</h2>
+          <p>很多讨论之所以冷掉，并不是因为话题不好，而是信息不完整。taohuzu论坛 建议在动手发帖前完成下面三步，让路过的成员能迅速判断自己是否帮得上忙。</p>
+          <h3>第一步：把标题写成一句完整的话</h3>
+          <p>标题里写清对象与目标，例如「桌面整理两个月后还能坚持的三件事」，比「分享经验」更容易被理解，也更容易被站内搜索命中。</p>
+          <h3>第二步：补上背景与已尝试的方法</h3>
+          <p>说明你处在什么阶段、手边有哪些条件、已经试过什么，以及卡在哪一步。提问时提供这些信息，回复质量会明显提升。</p>
+          <h3>第三步：留下可执行的结论</h3>
+          <p>讨论结束后，建议在正文末尾补一段小结，写清实际采用的做法与结果。这样帖子就从一次求助，变成了别人可以借鉴的记录。</p>
+          <div class="quote">「先讲清背景，再讲清问题，最后讲清结果——这是桃花族社区里最受欢迎的打字顺序。」——社区版主团队整理</div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=760&q=60" alt="桃花族论坛成员在桌前讨论发帖规范与排版技巧" loading="lazy" width="760" height="560">
+          <div class="numbers">
+            <div><b>18</b><span>主题版块</span></div>
+            <div><b>36</b><span>常驻版主</span></div>
+            <div><b>128</b><span>每日新帖</span></div>
+            <div><b>24h</b><span>平均回复时延</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">关于 taohuzu论坛 的常见问题</h2>
+        <p>下面收录了成员问得最多的几类问题。如果你的疑问没有出现在这里，可以在互助问答版发帖，或通过投稿入口提交内容建议。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">taohuzu论坛和桃花族社区是什么关系？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>桃花族是社区名称，taohuzu论坛是该社区的中文论坛站点。你可以把它理解为桃花族成员日常发帖、评论与交换经验的固定场所，所有版块规则与公告都发布在这个站点内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新注册成员有哪些限制？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>新成员可正常浏览与回复，发帖时需先通过新手引导，完成一次发帖规范阅读。前三次发帖会由志愿者跟进补充缺失信息。功能限制会随参与时长与内容质量逐步放开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">帖子被折叠或删除时如何了解更多细节？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>处理结果会通过站内信说明原因，并给出可修改的具体项。多数情况下，调整标题、补充来源或移除争议描述后，帖子可以在原版块重新发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与桃花族论坛的内容共建？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以申请成为版块志愿者，协助整理精选帖与维护标签；也可以直接投稿，把完整的经验整理成一篇帖子。投稿入口在页面底部，填写主题与大纲即可提交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站内搜索是怎么匹配话题的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索会在话题标题、简介与标签范围内进行关键词匹配，并即时显示匹配结果。如果关键词过窄，可以尝试更换为更常见的主题词，例如「整理」「阅读」「写作」。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">加入桃花族社区，从一条认真的回复开始</h2>
+          <p>在 taohuzu论坛 写下一段经验、回答一个具体问题，或者把自己正在做的练习贴出来。社区会把这些内容整理进版块归档，让下一个遇到同样问题的人少走弯路。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-ghost" type="button" id="openSubmit">投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="openReport">内容反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>taohuzu论坛</h3>
+        <p>桃花族社区的中文交流平台，提供生活资讯、兴趣小组、技能提升与互助问答等版块，坚持清晰分区与友善讨论。</p>
+        <p>内容整理周期：每周一次 · 站点维护：社区运营组</p>
+      </div>
+      <div>
+        <h3>版块导航</h3>
+        <a href="#boards">生活资讯</a>
+        <a href="#boards">兴趣小组</a>
+        <a href="#boards">技能提升</a>
+        <a href="#boards">互助问答</a>
+      </div>
+      <div>
+        <h3>社区支持</h3>
+        <a href="#guide">发帖指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#topics">热门话题</a>
+        <a href="#join">投稿与反馈</a>
+      </div>
+      <div>
+        <h3>关于社区</h3>
+        <a href="#top">回到首页</a>
+        <a href="#guide">版主团队</a>
+        <a href="#faq">规则说明</a>
+        <a href="#join">联系我们</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 taohuzu论坛 · 桃花族社区。保留所有权利。</span>
+      <span>本站内容由社区成员共同创作与整理，转载前请注明来源。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写你希望分享的主题，运营组会在三个工作日内回复整合建议。</p>
+    <form id="submitForm">
+      <label for="submitTitleInput">投稿主题</label>
+      <input id="submitTitleInput" name="title" type="text" placeholder="例如：我的桌面整理复盘" required>
+      <label for="submitBoard">建议版块</label>
+      <select id="submitBoard" name="board">
+        <option>生活资讯</option>
+        <option>兴趣小组</option>
+        <option>技能提升</option>
+        <option>互助问答</option>
+      </select>
+      <label for="submitDesc">内容大纲</label>
+      <textarea id="submitDesc" name="desc" rows="4" placeholder="简单说明你打算写什么、想解决什么问题" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close-modal>取消</button>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果你在 taohuzu论坛 遇到表述不清、信息失实或影响阅读的内容，请把具体情况告诉我们。</p>
+    <form id="reportForm">
+      <label for="reportType">反馈类型</label>
+      <select id="reportType" name="type">
+        <option>信息不准确</option>
+        <option>排版难以阅读</option>
+        <option>重复发布</option>
+        <option>其他建议</option>
+      </select>
+      <label for="reportDesc">具体情况</label>
+      <textarea id="reportDesc" name="desc" rows="4" placeholder="请描述帖子标题与需要说明的问题" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close-modal>取消</button>
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"taohuzu论坛",
+  "alternateName":"桃花族论坛",
+  "url":"https://www.taohuzu.example/",
+  "description":"taohuzu论坛是桃花族社区的中文交流平台，汇集生活分享、经验问答、兴趣小组与每日精选话题。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"桃花族社区",
+    "url":"https://www.taohuzu.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.taohuzu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function () {
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function () {
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Board tag filter */
+  var tags = document.querySelectorAll('.tag');
+  var boardCards = document.querySelectorAll('#boardGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  var names = { all: '全部版块', life: '生活', hobby: '兴趣', skill: '技能', help: '互助' };
+  tags.forEach(function (tag) {
+    tag.addEventListener('click', function () {
+      tags.forEach(function (t) { t.setAttribute('aria-pressed', 'false'); });
+      tag.setAttribute('aria-pressed', 'true');
+      var f = tag.getAttribute('data-filter');
+      var count = 0;
+      boardCards.forEach(function (card) {
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if (match) count++;
+      });
+      filterNote.textContent = '当前显示：' + names[f] + '，共 ' + count + ' 个版块。';
+    });
+  });
+
+  /* Search filtering on topics */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var topicItems = document.querySelectorAll('#topicList .topic');
+  var topicEmpty = document.getElementById('topicEmpty');
+  function runSearch(q) {
+    q = q.trim().toLowerCase();
+    var visible = 0;
+    topicItems.forEach(function (item) {
+      var text = item.textContent.toLowerCase() + ' ' + (item.getAttribute('data-cat') || '');
+      var match = !q || text.indexOf(q) !== -1;
+      item.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    topicEmpty.hidden = visible !== 0;
+    if (q) showToast(visible ? '找到 ' + visible + ' 条相关话题' : '没有匹配的话题');
+  }
+  searchForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    runSearch(searchInput.value);
+    document.getElementById('topics').scrollIntoView({ behavior: 'smooth' });
+  });
+  searchInput.addEventListener('input', function () {
+    if (searchInput.value.trim() === '') runSearch('');
+  });
+
+  /* Like & save */
+  document.querySelectorAll('.likeBtn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = base + (liked ? 0 : 1);
+      btn.classList.toggle('liked', !liked);
+      btn.setAttribute('aria-pressed', String(!liked));
+      btn.innerHTML = (liked ? '♡ 赞 ' : '♥ 已赞 ') + '<b>' + num + '</b>';
+      showToast(liked ? '已取消点赞' : '已点赞，感谢你的支持');
+    });
+  });
+  document.querySelectorAll('.saveBtn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.classList.toggle('saved', !saved);
+      btn.setAttribute('aria-pressed', String(!saved));
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入你的收藏列表');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* Modals */
+  function openModal(id) {
+    document.getElementById(id).classList.add('show');
+  }
+  function closeModals() {
+    document.querySelectorAll('.modal-mask').forEach(function (m) { m.classList.remove('show'); });
+  }
+  document.getElementById('openSubmit').addEventListener('click', function () { openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function () { openModal('reportModal'); });
+  document.querySelectorAll('[data-close-modal]').forEach(function (b) {
+    b.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function (m) {
+    m.addEventListener('click', function (e) { if (e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModals(); });
+
+  document.getElementById('submitForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    closeModals();
+    this.reset();
+    showToast('投稿已提交，运营组会在三个工作日内回复');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    closeModals();
+    this.reset();
+    showToast('反馈已收到，感谢你帮助改进社区内容');
+  });
+
+  /* Back to top + active nav */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function () {
+    backTop.classList.toggle('show', window.scrollY > 520);
+    var sections = ['top', 'boards', 'topics', 'guide', 'faq', 'join'];
+    var current = 'top';
+    sections.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top <= 120) current = id;
+    });
+    document.querySelectorAll('.site-nav a').forEach(function (a) {
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }, { passive: true });
+  backTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
